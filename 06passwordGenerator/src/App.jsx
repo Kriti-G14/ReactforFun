@@ -1,4 +1,4 @@
-
+import { RefreshCw } from "lucide-react";
 import { useState, useCallback, useEffect, useRef } from 'react'
 
 function App() {
@@ -56,6 +56,7 @@ function App() {
           ref={passwordRef}
         />
 
+
       <button
   onClick={copyPasswordToClipboard}
   className="outline-none px-3 bg-blue-700 text-white py-0.5 shrink-0
@@ -102,6 +103,14 @@ function App() {
 
           <label htmlFor="characterInput">Characters</label>
         </div>
+
+
+        <button
+          onClick={passwordGenerator}
+          className="bg-blue-600 text-white p-2 rounded-lg hover:bg-blue-700"
+>
+          <RefreshCw size={18} color="white" />
+        </button>
 
       </div>
     </div>
