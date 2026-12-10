@@ -5,7 +5,7 @@ function Github() {
     const data = useLoaderData()
     // const [data, setData] = useState([])
     // useEffect(() => {
-    //  fetch('https://api.github.com/users/hiteshchoudhary')
+    //  fetch('https://api.github.com/users/KritiGarg1114')
     //  .then(response => response.json())
     //  .then(data => {
     //     console.log(data);
@@ -13,11 +13,23 @@ function Github() {
     //  })
     // }, [])
     
-  return (
-    <div className='text-center m-4 bg-gray-600 text-white p-4 text-3xl'>Github followers: {data.followers}
-    <img src={data.avatar_url} alt="Git picture" width={300} />
+return (
+  <div className="m-4 text-center text-white">
+
+    {/* Gray band only for followers */}
+    <div className="bg-gray-800 p-4 text-3xl">
+      Github followers: {data.followers}
     </div>
-  )
+
+    {/* Image beneath the gray band */}
+    <img
+      src={`https://github.com/KritiGarg1114.png`}
+      alt="Git picture"
+      className="w-72 mx-auto mt-4"
+    />
+
+  </div>
+)
 }
 
 export default Github

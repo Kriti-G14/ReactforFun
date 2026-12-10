@@ -33,13 +33,17 @@ export default function Home() {
                     </div>
                 </div>
 
-                <div className="absolute inset-0 w-full sm:my-20 sm:pt-1 pt-12 h-full">
-                    <img className="w-96" src="https://i.ibb.co/5BCcDYB/Remote2.png" alt="image1" />
-                </div>
+                <div className="absolute inset-0 flex h-full w-full items-start pt-12 pl-4 sm:items-center sm:pt-0 sm:pl-16">
+    <img
+        className="w-96 rounded-2xl object-cover"
+        src="https://images.unsplash.com/photo-1796094509824-c63b180166d5?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        alt="image1"
+    />
+</div>
             </aside>
 
             <div className="grid place-items-center sm:mt-20">
-                <img className="sm:w-96 w-48" src="https://i.ibb.co/2M7rtLk/Remote1.png" alt="image2" />
+                <img className="w-48 rounded-2xl object-cover sm:w-96" src="https://images.unsplash.com/photo-1795263215316-fcfa9e57aade?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="image2" />
             </div>
 
             <h1 className="text-center text-2xl sm:text-5xl py-10 font-medium">Lorem Ipsum Yojo</h1>

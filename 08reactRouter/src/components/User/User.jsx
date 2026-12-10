@@ -3,7 +3,7 @@ import { useParams } from 'react-router-dom'
 function User() {
   const {userid} = useParams()
   return (
-    <div className ='bg-red-400 text-white text-xl p-4'>User: {userid}</div>
+    <div className ='bg-red-600 text-white text-2xl text-center p-4'>User: {userid}</div>
   )
 }
 
